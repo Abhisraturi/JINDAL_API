@@ -1,0 +1,7 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+python-snap7
+netaddr
+pydantic
